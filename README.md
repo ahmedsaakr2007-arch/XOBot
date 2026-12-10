@@ -1,6 +1,6 @@
 # XOBot
 
-Tic-tac-toe against a computer player that searches every line with minimax, so it cannot be beaten: the best you can get is a draw. Written as a small C++17 exercise in recursion and game search.
+Tic-tac-toe in the terminal against a computer player that searches every line with minimax, so it cannot be beaten: the best you can get is a draw. Made for one person playing a quick game, and written as a small C++17 exercise in recursion and game search.
 
 ## Build and run
 
@@ -94,6 +94,18 @@ AI plays 1
  7 | 8 | 9
 
 Your move (1-9, q to stop): 
+```
+
+## Why it cannot be beaten
+
+The AI runs minimax over the whole game tree, every line to the end, with no depth limit and no randomness, so it never loses. A perfect game from you ends in a draw, which the program reports as `Result: draw - the AI cannot be beaten.` When you leave it an opening, it takes the win. This is the end of a real game played with the moves 1, 2, 7, 6, 9:
+
+```
+ X | X | O
+ O | O | X
+ X | O | X
+
+Result: draw - the AI cannot be beaten.
 ```
 
 ## Data

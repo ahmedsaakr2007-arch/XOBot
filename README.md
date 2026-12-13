@@ -116,9 +116,6 @@ Nothing is stored. Every run starts from an empty board.
 
 Only 3x3, no score keeping across games, no difficulty levels, and the AI always plays second.
 
-## Licence
-
-MIT, in [LICENSE](LICENSE).
 
 ## Author
 

@@ -1,3 +1,4 @@
+#error "gate proof: this line must stop the build"
 // XOBot - tic-tac-toe with an unbeatable minimax AI in C++
 #include <algorithm>
 #include <iostream>
